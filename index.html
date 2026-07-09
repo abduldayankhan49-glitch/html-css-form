@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Form</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form onsubmit="return validateForm()">
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter Name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter Email" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter Password" required>
+
+        <label>Date</label>
+        <input type="date" required>
+
+        <label>Time</label>
+        <input type="time" required>
+
+        <label>Gender</label><br>
+        <input type="radio" name="gender" required> Male
+        <input type="radio" name="gender"> Female
+        <br><br>
+
+        <label>Skills</label><br>
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS
+        <input type="checkbox"> JavaScript
+        <br><br>
+
+        <label>City</label>
+        <select required>
+            <option value="">Select City</option>
+            <option>Hyderabad</option>
+            <option>Karachi</option>
+            <option>Lahore</option>
+        </select>
+
+        <label>Upload Image (.png/.jpg)</label>
+        <input type="file" id="file" accept=".png,.jpg,.jpeg" required>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</div>
+
+<script>
+function validateForm() {
+
+let file=document.getElementById("file").value;
+
+if(file==""){
+alert("Please Upload Image");
+return false;
+}
+
+alert("Form Submitted Successfully!");
+
+return true;
+
+}
+</script>
+
+</body>
+</html>
